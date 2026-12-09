@@ -1,20 +1,20 @@
 {
-  "name": "microsoft_agents_hosting_aiohttp",
-  "package": "microsoft-agents-hosting-aiohttp",
-  "version": "1.0.0",
-  "title": "مكتبة microsoft_agents_hosting_aiohttp — مكتبة microsoft_agents للغة APL للغة APL",
-  "description": "مكتبة microsoft_agents للغة APL. كلمات عربية للغة APL تلف حزمة microsoft_agents.",
-  "entry": "microsoft_agents_hosting_aiohttp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "microsoft-agents-hosting-aiohttp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "microsoft_agents_hosting_aiohttp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-microsoft_agents_hosting_aiohttp"
+ "name": "microsoft_agents_hosting_aiohttp",
+ "package": "microsoft-agents-hosting-aiohttp",
+ "version": "1.0.0",
+ "title": "مكتبة microsoft_agents_hosting_aiohttp للغة APL",
+ "description": "مكتبة microsoft_agents للغة APL. كلمات عربية للغة APL تلف حزمة microsoft_agents.",
+ "entry": "microsoft_agents_hosting_aiohttp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "microsoft-agents-hosting-aiohttp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "microsoft_agents_hosting_aiohttp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-microsoft_agents_hosting_aiohttp"
 }
